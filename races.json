@@ -1,21 +1,8 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-11-28T02:45:12.543Z",
- "count": 74,
+ "updatedAt": "2026-11-29T01:21:14.167Z",
+ "count": 73,
  "races": [
-  {
-   "id": "tr_hearttoheartrun2026",
-   "name": "HEART TO HEART RUN 2026",
-   "date": "2026-11-28",
-   "location": "Bangkok",
-   "organizer": "ไทยประกันชีวิต x ThaiRun",
-   "distancesKm": [
-    5
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/hearttoheartrun2026",
-   "regOpen": false
-  },
   {
    "id": "tr_supercchefrun5",
    "name": "SUPER C CHEF RUN MINIMARATHON 5",
