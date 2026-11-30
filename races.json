@@ -1,52 +1,8 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-11-29T01:21:14.167Z",
- "count": 73,
+ "updatedAt": "2026-11-30T01:57:45.996Z",
+ "count": 70,
  "races": [
-  {
-   "id": "tr_supercchefrun5",
-   "name": "SUPER C CHEF RUN MINIMARATHON 5",
-   "date": "2026-11-29",
-   "location": "Samut Sakhon",
-   "organizer": "SUPER C CHEF RUN MINI MARATHON",
-   "distancesKm": [
-    5,
-    10
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/supercchefrun5",
-   "regOpen": false
-  },
-  {
-   "id": "tr_kobfa4",
-   "name": "ขอบฟ้ากว้าง RUN วิ่งด้วยกันกับคนพิเศษ ครั้งที่ 4",
-   "date": "2026-11-29",
-   "location": "Khon Kaen",
-   "organizer": "มูลนิธิขอบฟ้ากว้าง",
-   "distancesKm": [
-    5,
-    10
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/kobfa4",
-   "regOpen": false
-  },
-  {
-   "id": "tr_phutajortrail69",
-   "name": "ภูตาจอเทรล๖๙ / Phutajor Trail 69",
-   "date": "2026-11-29",
-   "location": "Phang-nga",
-   "organizer": "บริษัท เคทียู เทรล จำกัด",
-   "distancesKm": [
-    5,
-    10,
-    21.1,
-    42.195
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/phutajortrail69",
-   "regOpen": false
-  },
   {
    "id": "tr_internationalanti-corruptionday2026runfordad",
    "name": "International Anti-Corruption Day 2026 Run For Dad",
