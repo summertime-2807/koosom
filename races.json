@@ -1,7 +1,7 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-01T09:25:07.083Z",
- "count": 72,
+ "updatedAt": "2026-12-02T16:14:06.876Z",
+ "count": 73,
  "races": [
   {
    "id": "tr_internationalanti-corruptionday2026runfordad",
@@ -106,8 +106,9 @@
   },
   {
    "id": "tr_moveplaytogether",
-   "name": "MOVE + PLAY TOGETHER (BANGKOK, PHUKET, SAMUI)",
+   "name": "MOVE + PLAY TOGETHER (SAMUI)",
    "date": "2026-12-12",
+   "location": "Surat Thani",
    "organizer": "Lub d x Wilder",
    "distancesKm": [
     5
@@ -626,6 +627,20 @@
    "regOpen": false
   },
   {
+   "id": "tr_healingracefestivalrunbyamazingthailandsuphanburi",
+   "name": "Healing Race Festival Run by Amazing Thailand SUPHANBURI",
+   "date": "2027-01-16",
+   "location": "Suphan Buri",
+   "organizer": "การท่องเที่ยวแห่งประเทศไทย (ททท.)",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/healingracefestivalrunbyamazingthailandsuphanburi",
+   "regOpen": false
+  },
+  {
    "id": "tr_hcmc2027",
    "name": "HCMC MARATHON 2027",
    "date": "2027-01-17",
@@ -713,7 +728,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/cowayrun",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_dutchmillhealthylifestylecharityrun",
