@@ -1,6 +1,6 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-02T16:14:06.876Z",
+ "updatedAt": "2026-12-03T20:34:51.917Z",
  "count": 73,
  "races": [
   {
@@ -638,7 +638,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/healingracefestivalrunbyamazingthailandsuphanburi",
-   "regOpen": false
+   "regOpen": true
   },
   {
    "id": "tr_hcmc2027",
