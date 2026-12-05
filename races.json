@@ -1,6 +1,6 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-03T20:34:51.917Z",
+ "updatedAt": "2026-12-05T02:28:42.991Z",
  "count": 73,
  "races": [
   {
@@ -593,7 +593,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/healingracefestivalrunbyamazingthailandchonburi",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_ramherorun2027",
