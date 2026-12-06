@@ -1,37 +1,8 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-05T02:28:42.991Z",
- "count": 73,
+ "updatedAt": "2026-12-06T01:44:39.243Z",
+ "count": 71,
  "races": [
-  {
-   "id": "tr_internationalanti-corruptionday2026runfordad",
-   "name": "International Anti-Corruption Day 2026 Run For Dad",
-   "date": "2026-12-05",
-   "location": "Bangkok",
-   "organizer": "JOG&JOY",
-   "distancesKm": [
-    5,
-    10,
-    21.1
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/internationalanti-corruptionday2026runfordad",
-   "regOpen": false
-  },
-  {
-   "id": "tr_roadtogive2026",
-   "name": "Road To Give Bangkok 2026",
-   "date": "2026-12-05",
-   "location": "Bangkok",
-   "organizer": "Marriott International ",
-   "distancesKm": [
-    5,
-    10
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/roadtogive2026",
-   "regOpen": false
-  },
   {
    "id": "tr_thaioilcharityrun2026",
    "name": "65th Anniversary – Thaioil Charity Run 2026 “Run For a Sustainable Future”",
@@ -102,7 +73,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/healingracefestivalrun",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_moveplaytogether",
@@ -405,7 +376,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/thonburirun2",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_tvacharityrunning2026",
@@ -492,7 +463,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/airforcerunpresentedby7-eleven",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_efinletsprofitrun2027",
@@ -757,7 +728,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/coffeerun2027",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_en-techrun2027",
@@ -875,7 +846,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/buengsifainightrun2027",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_arurun2027",
