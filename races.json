@@ -1,6 +1,6 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-07T01:55:29.113Z",
+ "updatedAt": "2026-12-08T06:46:20.523Z",
  "count": 68,
  "races": [
   {
@@ -30,7 +30,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/healingracefestivalrun",
-   "regOpen": false
+   "regOpen": true
   },
   {
    "id": "tr_moveplaytogether",
@@ -333,7 +333,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/thonburirun2",
-   "regOpen": false
+   "regOpen": true
   },
   {
    "id": "tr_tvacharityrunning2026",
@@ -521,7 +521,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/healingracefestivalrunbyamazingthailandchonburi",
-   "regOpen": false
+   "regOpen": true
   },
   {
    "id": "tr_ramherorun2027",
