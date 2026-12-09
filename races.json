@@ -1,8 +1,20 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-08T06:46:20.523Z",
- "count": 68,
+ "updatedAt": "2026-12-09T04:50:31.008Z",
+ "count": 71,
  "races": [
+  {
+   "id": "tr_asicsxthairun-shakeoutrun",
+   "name": "ASICS x ThaiRun Shake Out Run",
+   "date": "2026-12-11",
+   "organizer": "ThaiRun",
+   "distancesKm": [
+    5
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/asicsxthairun-shakeoutrun",
+   "regOpen": false
+  },
   {
    "id": "tr_tourroadtofuji2026",
    "name": "(พาเพื่อนวิ่ง) ROAD TO MT.FUJI MARATHON 2026",
@@ -30,7 +42,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/healingracefestivalrun",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_moveplaytogether",
@@ -688,6 +700,22 @@
    "regOpen": false
   },
   {
+   "id": "tr_dsrucharityrun2027",
+   "name": "DSRU Charity Run",
+   "date": "2027-01-31",
+   "location": "Bangkok",
+   "organizer": "สมาคมนักเรียนเก่า โรงเรียนสาธิตมหาวิทยาลัยรามคำแหง",
+   "distancesKm": [
+    5,
+    10,
+    21.1,
+    42.195
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/dsrucharityrun2027",
+   "regOpen": true
+  },
+  {
    "id": "tr_en-techrun2027",
    "name": "EN-TECH RUN 2027",
    "date": "2027-01-31",
@@ -891,6 +919,22 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/nongmuangminimarathon2027",
+   "regOpen": true
+  },
+  {
+   "id": "tr_gmi2027",
+   "name": "GMI MINI MARATHON 2027",
+   "date": "2027-02-28",
+   "location": "Bangkok",
+   "organizer": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี",
+   "distancesKm": [
+    5,
+    10,
+    21.1,
+    42.195
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/gmi2027",
    "regOpen": true
   },
   {
