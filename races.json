@@ -1,7 +1,7 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-09T04:50:31.008Z",
- "count": 71,
+ "updatedAt": "2026-12-10T08:52:30.244Z",
+ "count": 72,
  "races": [
   {
    "id": "tr_asicsxthairun-shakeoutrun",
@@ -345,7 +345,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/thonburirun2",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_tvacharityrunning2026",
@@ -477,7 +477,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/bangkokbankfriendrun2027",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_genrace2027",
@@ -773,6 +773,22 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/suanphueng100ultramarathonep5",
+   "regOpen": true
+  },
+  {
+   "id": "tr_hellokittyanddeardaniel",
+   "name": "HELLO KITTY & DEAR DANIEL LOVE AND LUCK RUN",
+   "date": "2027-02-07",
+   "location": "Bangkok",
+   "organizer": "YOUNG SON'S",
+   "distancesKm": [
+    5,
+    10,
+    21.1,
+    42.195
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/hellokittyanddeardaniel",
    "regOpen": true
   },
   {
