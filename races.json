@@ -1,20 +1,8 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-10T08:52:30.244Z",
- "count": 72,
+ "updatedAt": "2026-12-12T10:34:41.170Z",
+ "count": 73,
  "races": [
-  {
-   "id": "tr_asicsxthairun-shakeoutrun",
-   "name": "ASICS x ThaiRun Shake Out Run",
-   "date": "2026-12-11",
-   "organizer": "ThaiRun",
-   "distancesKm": [
-    5
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/asicsxthairun-shakeoutrun",
-   "regOpen": false
-  },
   {
    "id": "tr_tourroadtofuji2026",
    "name": "(พาเพื่อนวิ่ง) ROAD TO MT.FUJI MARATHON 2026",
@@ -55,7 +43,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/moveplaytogether",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_amazonrun2026onceuponarun",
@@ -776,6 +764,20 @@
    "regOpen": true
   },
   {
+   "id": "tr_beautyrun2027",
+   "name": "Beauty Run 2027",
+   "date": "2027-02-07",
+   "location": "Bangkok",
+   "organizer": "ADDICT CO., LTD.",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/beautyrun2027",
+   "regOpen": true
+  },
+  {
    "id": "tr_hellokittyanddeardaniel",
    "name": "HELLO KITTY & DEAR DANIEL LOVE AND LUCK RUN",
    "date": "2027-02-07",
@@ -981,6 +983,20 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/clone_1794812788_nakhonchiangrairun2027",
+   "regOpen": true
+  },
+  {
+   "id": "tr_runforbettercity2027",
+   "name": "Run For Better City 2027",
+   "date": "2027-03-07",
+   "location": "Bangkok",
+   "organizer": "คณะสถาปัตยกรรมศาสตร์ และ สมาคมนิสิตเก่าคณะสถาปัตยกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/runforbettercity2027",
    "regOpen": true
   },
   {
