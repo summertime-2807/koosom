@@ -1,50 +1,8 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-12T10:34:41.170Z",
- "count": 73,
+ "updatedAt": "2026-12-13T08:40:50.023Z",
+ "count": 70,
  "races": [
-  {
-   "id": "tr_tourroadtofuji2026",
-   "name": "(พาเพื่อนวิ่ง) ROAD TO MT.FUJI MARATHON 2026",
-   "date": "2026-12-12",
-   "organizer": "ThaiRun-X",
-   "distancesKm": [
-    5,
-    10,
-    21.1,
-    42.195
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/tourroadtofuji2026",
-   "regOpen": false
-  },
-  {
-   "id": "tr_healingracefestivalrun",
-   "name": "Healing Race Festival Run by Amazing Thailand",
-   "date": "2026-12-12",
-   "location": "Phetchabun",
-   "organizer": "การท่องเที่ยวแห่งประเทศไทย (ททท.)",
-   "distancesKm": [
-    5,
-    10
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/healingracefestivalrun",
-   "regOpen": false
-  },
-  {
-   "id": "tr_moveplaytogether",
-   "name": "MOVE + PLAY TOGETHER (SAMUI)",
-   "date": "2026-12-12",
-   "location": "Surat Thani",
-   "organizer": "Lub d x Wilder",
-   "distancesKm": [
-    5
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/moveplaytogether",
-   "regOpen": false
-  },
   {
    "id": "tr_amazonrun2026onceuponarun",
    "name": "Amazon Run 2026 Once Upon A Run",
@@ -987,7 +945,7 @@
   },
   {
    "id": "tr_runforbettercity2027",
-   "name": "Run For Better City 2027",
+   "name": "วิ่งสร้างเมือง 2027 ตอน รรร ระบาย",
    "date": "2027-03-07",
    "location": "Bangkok",
    "organizer": "คณะสถาปัตยกรรมศาสตร์ และ สมาคมนิสิตเก่าคณะสถาปัตยกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย",
