@@ -1,65 +1,8 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-13T08:40:50.023Z",
- "count": 70,
+ "updatedAt": "2026-12-14T08:59:34.335Z",
+ "count": 66,
  "races": [
-  {
-   "id": "tr_amazonrun2026onceuponarun",
-   "name": "Amazon Run 2026 Once Upon A Run",
-   "date": "2026-12-13",
-   "organizer": "บริษัท หนึ่งเก้าสตูดิโอ จำกัด",
-   "distancesKm": [
-    5,
-    10,
-    21.1,
-    42.195
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/amazonrun2026onceuponarun",
-   "regOpen": false
-  },
-  {
-   "id": "tr_kurun6",
-   "name": "KU RUN 6 “Green Heart, Great Hope, Good Health” CHARITY RUN For Kasetsart Hospital",
-   "date": "2026-12-13",
-   "location": "Bangkok",
-   "organizer": "สมาคมนิสิตเก่ามหาวิทยาลัยเกษตรศาสตร์ ในพระบรมราชูปถัมภ์ ร่วมกับ มหาวิทยาลัยเกษตรศาสตร์",
-   "distancesKm": [
-    5,
-    10
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/kurun6",
-   "regOpen": false
-  },
-  {
-   "id": "tr_runforfun",
-   "name": "RUN FOR FUN รัน ฟ.ฟัน",
-   "date": "2026-12-13",
-   "organizer": "สโมสรนักศึกษาทันตแพทย์ ร่วมกับ คณะทันตแพทยศาสตร์ มหาวิทยาลัยมหิดล และมูลนิธิมหาวิทยาลัยมหิดล",
-   "distancesKm": [
-    5,
-    10
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/runforfun",
-   "regOpen": false
-  },
-  {
-   "id": "tr_spmhalfmarathon",
-   "name": "Sportsmall Half Marathon 2026",
-   "date": "2026-12-13",
-   "location": "Bangkok",
-   "organizer": "SportsMall (สปอร์ตมอลล์) บริษัท เดอะมอลล์ กรุ๊ป จำกัด",
-   "distancesKm": [
-    5,
-    10,
-    21.1
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/spmhalfmarathon",
-   "regOpen": false
-  },
   {
    "id": "tr_chiangdao100ultratrail2026",
    "name": "CHIANG DAO 100 Ultra Trail 2026 Presented by DECATHLON",
@@ -276,7 +219,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/santarunpunsuk2026",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_thonburirun2",
@@ -364,7 +307,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/neramitnightrun2026%40hatyai",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_airforcerunpresentedby7-eleven",
