@@ -1,6 +1,6 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-14T08:59:34.335Z",
+ "updatedAt": "2026-12-15T14:59:43.775Z",
  "count": 66,
  "races": [
   {
@@ -192,7 +192,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/chiangmaimarathon2026-foreigner",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_oceancrossing2026taluisland",
@@ -279,7 +279,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/chiangmaimarathon2026",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_runjuanrunzing",
@@ -307,7 +307,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/neramitnightrun2026%40hatyai",
-   "regOpen": false
+   "regOpen": true
   },
   {
    "id": "tr_airforcerunpresentedby7-eleven",
@@ -513,7 +513,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/nakhonchiangrairun2027",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_vtrail2027",
@@ -884,7 +884,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/clone_1794812788_nakhonchiangrairun2027",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_runforbettercity2027",
