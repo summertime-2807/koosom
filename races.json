@@ -1,6 +1,6 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-15T14:59:43.775Z",
+ "updatedAt": "2026-12-16T09:13:04.527Z",
  "count": 66,
  "races": [
   {
@@ -437,7 +437,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/ramherorun2027",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_bangkokmarathon2026",
