@@ -1,23 +1,8 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-18T23:44:25.605Z",
- "count": 68,
+ "updatedAt": "2026-12-19T23:06:55.579Z",
+ "count": 67,
  "races": [
-  {
-   "id": "tr_chiangdao100ultratrail2026",
-   "name": "CHIANG DAO 100 Ultra Trail 2026 Presented by DECATHLON",
-   "date": "2026-12-19",
-   "location": "Chiang Mai",
-   "organizer": "Five Sports Creator x Mae Khanin Club",
-   "distancesKm": [
-    10,
-    21.1,
-    42.195
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/chiangdao100ultratrail2026",
-   "regOpen": false
-  },
   {
    "id": "tr_bs21-shoes-2026",
    "name": "adidas Adizero Evo SL Bangsaen21-2026",
