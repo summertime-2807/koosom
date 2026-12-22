@@ -1,7 +1,7 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-20T23:39:25.793Z",
- "count": 50,
+ "updatedAt": "2026-12-22T02:11:14.739Z",
+ "count": 51,
  "races": [
   {
    "id": "tr_runjuanrunzing",
@@ -29,7 +29,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/neramitnightrun2026%40hatyai",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_airforcerunpresentedby7-eleven",
@@ -708,6 +708,22 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/danang2027",
+   "regOpen": true
+  },
+  {
+   "id": "tr_phrachomklaorun2027",
+   "name": "Phrachomklao Run 2027",
+   "date": "2027-03-21",
+   "location": "Phetchaburi",
+   "organizer": "โรงพยาบาลพระจอมเกล้าจังหวัดเพชรบุรี",
+   "distancesKm": [
+    5,
+    10,
+    21.1,
+    42.195
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/phrachomklaorun2027",
    "regOpen": true
   },
   {
