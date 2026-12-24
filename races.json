@@ -1,6 +1,6 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-23T00:31:44.625Z",
+ "updatedAt": "2026-12-24T00:27:03.029Z",
  "count": 51,
  "races": [
   {
@@ -265,7 +265,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/saturdayschoolrun2026",
-   "regOpen": false
+   "regOpen": true
   },
   {
    "id": "tr_cowayrun",
