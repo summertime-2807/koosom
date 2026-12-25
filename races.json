@@ -1,7 +1,7 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-24T00:27:03.029Z",
- "count": 51,
+ "updatedAt": "2026-12-25T00:19:05.708Z",
+ "count": 52,
  "races": [
   {
    "id": "tr_runjuanrunzing",
@@ -724,6 +724,20 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/phrachomklaorun2027",
+   "regOpen": true
+  },
+  {
+   "id": "tr_blackwhiteandrun2027",
+   "name": "Black & White and Run 2027",
+   "date": "2027-03-28",
+   "location": "Bangkok",
+   "organizer": "บริษัท มดยักษ์ใหญ่ จำกัด",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/blackwhiteandrun2027",
    "regOpen": true
   },
   {
