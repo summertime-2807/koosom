@@ -1,22 +1,8 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-26T00:08:08.311Z",
- "count": 55,
+ "updatedAt": "2026-12-26T23:42:49.340Z",
+ "count": 54,
  "races": [
-  {
-   "id": "tr_airforcerunpresentedby7-eleven",
-   "name": "ALL member AIR FORCE RUN Presented By 7-Eleven",
-   "date": "2026-12-26",
-   "location": "Bangkok",
-   "organizer": "7-Eleven Thailand",
-   "distancesKm": [
-    5,
-    10
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/airforcerunpresentedby7-eleven",
-   "regOpen": false
-  },
   {
    "id": "tr_efinletsprofitrun2027",
    "name": "efin Let’s PROFIT RUN 2027",
