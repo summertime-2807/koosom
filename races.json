@@ -1,36 +1,8 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-25T00:19:05.708Z",
- "count": 52,
+ "updatedAt": "2026-12-26T00:08:08.311Z",
+ "count": 55,
  "races": [
-  {
-   "id": "tr_runjuanrunzing",
-   "name": "RUNJUAN RUNZING",
-   "date": "2026-12-25",
-   "organizer": "Rubsarb Production & MadamSo",
-   "distancesKm": [
-    5,
-    10,
-    21.1,
-    42.195
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/runjuanrunzing",
-   "regOpen": true
-  },
-  {
-   "id": "tr_neramitnightrun2026@hatyai",
-   "name": "เนรมิตไนท์รัน2026@หาดใหญ่",
-   "date": "2026-12-25",
-   "location": "Songkhla",
-   "organizer": "การท่องเที่ยวแห่งประเทศไทย (ททท.) สำนักงานหาดใหญ่",
-   "distancesKm": [
-    5
-   ],
-   "source": "race.thai.run",
-   "url": "https://race.thai.run/neramitnightrun2026%40hatyai",
-   "regOpen": false
-  },
   {
    "id": "tr_airforcerunpresentedby7-eleven",
    "name": "ALL member AIR FORCE RUN Presented By 7-Eleven",
@@ -114,7 +86,21 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/muteyou",
-   "regOpen": true
+   "regOpen": false
+  },
+  {
+   "id": "tr_firstjoyrun2",
+   "name": "กรุงเทพดีต่อใจ First Joy Run#2",
+   "date": "2027-01-09",
+   "location": "Bangkok",
+   "organizer": "บริษัท ทศภาค จำกัด",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/firstjoyrun2",
+   "regOpen": false
   },
   {
    "id": "tr_bangkokmarathon2026foreigner",
@@ -294,6 +280,19 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/dutchmillhealthylifestylecharityrun",
+   "regOpen": true
+  },
+  {
+   "id": "tr_ikea2027",
+   "name": "Miles for Smiles : IKEA Festive Fun Walk & Run",
+   "date": "2027-01-30",
+   "location": "Nonthaburi",
+   "organizer": "IKEA Bang Yai",
+   "distancesKm": [
+    5
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/ikea2027",
    "regOpen": true
   },
   {
@@ -504,6 +503,20 @@
    "regOpen": true
   },
   {
+   "id": "tr_yourbestmomentscouplerun2027",
+   "name": "Your Best Moments Couple Run 2027",
+   "date": "2027-02-14",
+   "location": "Bangkok",
+   "organizer": "บริษัท สยามเฮลท์ กรุ๊ป จำกัด (แบรนด์ DENTISTE')",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/yourbestmomentscouplerun2027",
+   "regOpen": true
+  },
+  {
    "id": "tr_kcrun",
    "name": "งานวิ่งคุ้มเกล้า - คุ้มชีวิต สตรีไทย ปลอดภัยมะเร็งเต้านม และนรีเวช",
    "date": "2027-02-14",
@@ -667,6 +680,22 @@
    "regOpen": true
   },
   {
+   "id": "tr_amz2027-series-1",
+   "name": "AmazingKids Series #1",
+   "date": "2027-03-20",
+   "location": "Chon Buri",
+   "organizer": "AmazingKids",
+   "distancesKm": [
+    5,
+    10,
+    21.1,
+    42.195
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/amz2027-series-1",
+   "regOpen": true
+  },
+  {
    "id": "tr_triathlonyearpassticket2027",
    "name": "AMAZINGKIDS2027 - Triathlon Festival Year Pass Ticket 2027",
    "date": "2027-03-20",
@@ -680,6 +709,22 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/triathlonyearpassticket2027",
+   "regOpen": true
+  },
+  {
+   "id": "tr_amz2027-triathlon-1",
+   "name": "AmazingTRI Series #1",
+   "date": "2027-03-20",
+   "location": "Chon Buri",
+   "organizer": "AmazingKids",
+   "distancesKm": [
+    5,
+    10,
+    21.1,
+    42.195
+   ],
+   "source": "race.thai.run",
+   "url": "https://race.thai.run/amz2027-triathlon-1",
    "regOpen": true
   },
   {
