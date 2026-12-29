@@ -1,6 +1,6 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-26T23:42:49.340Z",
+ "updatedAt": "2026-12-29T03:01:00.051Z",
  "count": 54,
  "races": [
   {
@@ -86,7 +86,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/firstjoyrun2",
-   "regOpen": false
+   "regOpen": true
   },
   {
    "id": "tr_bangkokmarathon2026foreigner",
@@ -679,7 +679,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/amz2027-series-1",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_triathlonyearpassticket2027",
@@ -711,7 +711,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/amz2027-triathlon-1",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_palukwingdaonthebeach2027",
