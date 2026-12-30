@@ -1,6 +1,6 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-29T03:01:00.051Z",
+ "updatedAt": "2026-12-30T01:21:52.780Z",
  "count": 54,
  "races": [
   {
@@ -663,7 +663,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/wuhanmarathon2027",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_amz2027-series-1",
