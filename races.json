@@ -1,6 +1,6 @@
 {
  "source": "race.thai.run",
- "updatedAt": "2026-12-30T01:21:52.780Z",
+ "updatedAt": "2027-01-01T01:25:54.680Z",
  "count": 54,
  "races": [
   {
@@ -176,7 +176,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/hcmc2027",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_leorunforchild2027",
@@ -429,7 +429,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/runalone2027",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_chaisaengrun2027",
@@ -572,7 +572,7 @@
    ],
    "source": "race.thai.run",
    "url": "https://race.thai.run/nongmuangminimarathon2027",
-   "regOpen": true
+   "regOpen": false
   },
   {
    "id": "tr_gmi2027",
